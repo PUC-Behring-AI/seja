@@ -4,7 +4,7 @@ version = "2.0.0"
 description = "SEJA MCP Server — Semiotic Engineering Governance harness for OpenCode agents"
 requires-python = ">=3.11"
 dependencies = [
-    "fastmcp>=3.0,<4",
+    "fastmcp>=3.0,<5",
     "python-statemachine>=2.1,<4",
     "pydantic>=2.0,<3",
     "uvicorn>=0.30,<1",
